@@ -1,3 +1,11 @@
+<!-- brand:top -->
+![FPS Template: Start your shooter here.](.github/banner.png)
+
+![Godot 4.8](https://img.shields.io/badge/Godot-4.8-009b4c?labelColor=2e2e2e&logo=godotengine&logoColor=white) ![language GDScript](https://img.shields.io/badge/language-GDScript-009b4c?labelColor=2e2e2e)
+
+**[Play in the browser](https://sen.duckenclaw.eu/portfolio/fps-character-controller-demo)**
+<!-- /brand:top -->
+
 # FPS Godot Template
 
 A comprehensive first-person shooter template for Godot 4.6+ featuring advanced movement mechanics, state-based architecture, and a complete settings system.
@@ -269,3 +277,11 @@ This template is provided as-is for use in your projects. Feel free to modify an
 **Template Version:** 1.1
 **Godot Version:** 4.6+
 **Last Updated:** 2026-06-13
+
+<!-- brand:end -->
+---
+
+<a href="https://sen.duckenclaw.eu"><img src=".github/duckclaw-icon.png" width="40" alt="DuckenClaw"></a>
+
+Made by [DuckenClaw](https://sen.duckenclaw.eu), game developer and designer. More projects in my [portfolio](https://sen.duckenclaw.eu/portfolio).
+<!-- /brand:end -->
